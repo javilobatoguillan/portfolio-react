@@ -13,10 +13,10 @@ const translations = {
       job3: { title: 'Desarrollador Web', company: 'Gerimedical SL.', period: '2020 - 2023', description: 'Diseño y ejecución de aplicaciones de venta al por mayor.' }
     },
     projects: {
-      title: 'Proyectos Destacados', view: 'Ver proyecto',
+      title: 'Proyectos Destacados', view: 'Ver proyectos',
       project1: { title: 'Módulos Automatizados', description: 'Creación de módulos personalizados para El Progreso, Diario de Pontevedra y Galicia É', url: 'https://elprogreso.es' },
       project2: { title: 'Plataforma Ecommerce', description: 'Plataforma de comercio electrónico con carrito de compras, pasarela de pago y panel administrativo.', url: 'https://enviomedical.com' },
-      project3: { title: 'Proyectos personales', description: 'Proyectos personales en los que demuestro mis habilidades con diferentes tecnologías' }
+      project3: { title: 'Proyectos personales', description: 'Proyectos personales en los que demuestro mis habilidades con diferentes tecnologías', url: 'https://linktr.ee/ProyectosJLobato' }
     },
     skills: { title: 'Habilidades', development: 'Desarrollo', design: 'Diseño', marketing: 'Marketing' },
     contact: { title: 'Contacto', subtitle: '¿Tienes un proyecto en mente? ¡Hablemos!', email: 'Enviar email', connect: 'Conectemos' }
